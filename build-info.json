@@ -1,0 +1,98 @@
+{
+  "configuration_sha256": "881f8a8971e8be8206248a641e95151ec64e9da596d6affd7b23b88f2ece4254",
+  "counts": {
+    "direct": {
+      "domains": 108703,
+      "ipv4": 4,
+      "ipv6": 0
+    },
+    "proxy": {
+      "domains": 4734,
+      "ipv4": 12,
+      "ipv6": 4
+    }
+  },
+  "generator": "rules",
+  "output_sha256": {
+    "glinet/direct.txt": "1e75b26602d3c27e21f3de5d6f165772a8c192684e64ded51ab2e2fa303164f8",
+    "glinet/proxy.txt": "a2781633b1df171694e75e04748278e00ecad432ef5d954a6bff09ee7294971b",
+    "rule-set/domain/direct.yaml": "897e654633372d53c6a91556b24b76e8e7a9dfc311c02240fd5186474bd5bc7e",
+    "rule-set/domain/proxy.yaml": "569d3d6df052f639bcb0f7e78900796305fa2ea5c63de5a74eb1e0e8b902de0c",
+    "rule-set/ipcidr/direct.yaml": "15152fde7e33c0a1ac0be2e9c91e33c5725f14e81e0a611f3034346a5d3b7f23",
+    "rule-set/ipcidr/proxy.yaml": "aa34ba55dfd78c0c255f20a964ef62fee13814473c58daefdf7505fc62ecad36"
+  },
+  "sources": [
+    {
+      "behavior": "domain",
+      "input_count": 4515,
+      "name": "gfw",
+      "normalized_count": 4515,
+      "policy": "proxy",
+      "sha256": "d3ec2d2f3647299791ac2c38e02314e830e2dec1e6929d8a3695453bc9a999c7",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/gfw.yaml"
+    },
+    {
+      "behavior": "domain",
+      "input_count": 257,
+      "name": "ai-not-cn",
+      "normalized_count": 257,
+      "policy": "proxy",
+      "sha256": "27992e717bc5c2d07adc6e84523474a9275eaefbf5f2189c599a55d5f185459b",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.yaml"
+    },
+    {
+      "behavior": "ipcidr",
+      "input_count": 12,
+      "name": "telegram",
+      "normalized_count": 12,
+      "policy": "proxy",
+      "sha256": "12a1e7bd189fc23db25e9ac45f3bb8e9a5978048541a0358a46ef72b110812ae",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/telegram.yaml"
+    },
+    {
+      "behavior": "domain",
+      "input_count": 108733,
+      "name": "cn",
+      "normalized_count": 108691,
+      "policy": "direct",
+      "sha256": "18684937d4d66b46f04b2b59803c014d20f6c6b53addf8fe69cbd7d657eba9a9",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/cn.yaml"
+    },
+    {
+      "behavior": "domain",
+      "input_count": 4,
+      "name": "custom-proxy-domains",
+      "normalized_count": 4,
+      "path": "custom/domain/proxy.yaml",
+      "policy": "proxy",
+      "sha256": "71b509c773293e0a08df634847828fb21e631521a2fa567917ff955b3ca308c6"
+    },
+    {
+      "behavior": "ipcidr",
+      "input_count": 4,
+      "name": "custom-proxy-ips",
+      "normalized_count": 4,
+      "path": "custom/ipcidr/proxy.yaml",
+      "policy": "proxy",
+      "sha256": "1962aefe549ab6b599e12daca93fa7e8f0d2cb59aac334683be6a2d18884d379"
+    },
+    {
+      "behavior": "domain",
+      "input_count": 12,
+      "name": "custom-direct-domains",
+      "normalized_count": 12,
+      "path": "custom/domain/direct.yaml",
+      "policy": "direct",
+      "sha256": "258c9fd779577757f1ea1534ec492f1baecf2c57786e174bc8b8a4b2eb63806c"
+    },
+    {
+      "behavior": "ipcidr",
+      "input_count": 4,
+      "name": "custom-direct-ips",
+      "normalized_count": 4,
+      "path": "custom/ipcidr/direct.yaml",
+      "policy": "direct",
+      "sha256": "db8b3f4111efc3363a61c43644bcfe333e2492a4d575968770703a29445a9237"
+    }
+  ]
+}
